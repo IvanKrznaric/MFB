@@ -32,7 +32,7 @@ C(Q) = \frac{Q^2}{100} + 25Q + 100,
 \end{equation*}
 where $Q$ denotes the level of production.
 
-Find the point of minimum average cost and comupte the corresponding minimal value.
+Find the point of minimum average cost and the corresponding minimal value.
 :::
 
 In the next problem, we are going to see the role convexity plays when working with economic quantities. We covered the algorithm for finding the intervals over which a function is convex in the previous chapter, but the formal definition of the notion of convexity is the following.
@@ -58,14 +58,14 @@ A financial analyst at the fund is modelling the risk of such a portfolio by the
 \begin{equation*}
     R(x) = (x^2 + 1) \cdot e^{x-1}, \qquad 0 \leq x \leq 1
 \end{equation*}
-where $x$ denotes the percentage of 10 million euros that is being invested in asset A, while the remaining $1-x$ percent of the inital 10 million is going to be invested in asset B.
+where $x$ denotes the percentage of 10 million euros that is being invested in asset A, while the rest of the money will be invested in asset B.
 
 - Find the intervals over which the risk $R(x)$ of the investment is convex and concave.
 -   After working on the possible solution, the analyst has proposed two possible strategies on how to invest those 10 million euros into these two assets:
     - Option 1. Invest 20% in asset A, and 80% in asset B.
     - Option 2. Invest 80% in asset A, and 20% in asset B.
     
-    If the fund invests 50% of 10 million according to option 1 and the other 50% of 10 million according to option 2, compare the risk of such a combined investment with the average risk of original investments.
+    If the fund invests 50% of the money according to option 1 and the other 50% according to option 2, compare the risk of such a combined investment with the average risk of original investments.
 - Does the relationship from the previous part of the problem hold regardless of the percentages prescribed by individual options of investment? Explain your answer!
 :::
 
@@ -122,9 +122,9 @@ Marija is working as an economist in a airline company and she's been given a ta
 \begin{equation*}
     q(p) = p \cdot e^{(n-5) \cdot p},
 \end{equation*}
-where $p$ denotes the average price, measured in hundreds of euros, of all the airline tickets sold by that company, while parameter $n$ denotes the number of daily flights, measured in thousands, that company provides.
+where $p$ denotes the average price of all the airline tickets sold, measured in hundreds of euros, while parameter $n$ denotes the number of daily flights the company provides, measured in thousands.
 
-If the average price of the tickets is equal to $p = 1$, determine the range of all possible values for the number of daily flights so that the demand is inelastic.
+If the average price of the tickets is equal to $p = 1$ unit, determine the range of all possible values for the number of daily flights so that the demand is inelastic.
 :::
 
 ````{solution} P96
