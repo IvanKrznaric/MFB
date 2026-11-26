@@ -134,10 +134,10 @@ If we want the function $q(p)$ to be inelastic at the level $p= 1$, then we need
 First, let's compute the coefficient of elasticity:
 \begin{equation*}
 \begin{split}
-E_{q,p} &= \frac{q}{p} \cdot q'(p) \\
-&= \frac{q}{q \cdot e^{(n-5)p}} \cdot ( p \cdot e^{(n-5)p})' \\
+E_{q,p} &= \frac{p}{q} \cdot q'(p) \\
+&= \frac{\cancel{p}}{ \cancel{p} \cdot e^{(n-5)p}} \cdot ( p \cdot e^{(n-5)p})' \\
 &= \frac{1}{e^{(n-5)p}} \cdot (e^{(n-5)p} + p \cdot e^{(n-5)p} \cdot (n-5)) \\
-&= \frac{1}{e^{(t+1)x}} \cdot e^{(n-5)p} \cdot (1+p(n-5)) \\
+&= \frac{1}{\cancel{e^{(n-5)p}}} \cdot \cancel{e^{(n-5)p}} \cdot (1+p(n-5)) \\
 &= 1+p(n-5).
 \end{split}
 \end{equation*}
