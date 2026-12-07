@@ -74,8 +74,8 @@ In a market, each product has its own price, demand and elasticity with respect 
 We will be refering to the elasticities $E_{q_1, p_2}$ and $E_{q_2, p_1}$ as **<span style = "color:green">cross-price elasticities,</span>** as they tell us what happens to the demand of one product if the price of another product increases. On the other hand, we will be reffering to the elasticities $E_{q_1, p_1}$ and $E_{q_2, p_2}$ simply as **<span style = "color:green">price elasticities,</span>** since they only tell us what happens to the demand of a product if its own price increases.
 
 Based on the value of the cross-price elasticities, we have the following categorization of products on a market:
-- if $\displaystyle E_{q_2, p_1} > 0,$ then the goods are **<span style = "color:green"> substitutes </span>**
-- if $E_{q_2, p_1} < 0,$ then the goods are **<span style = "color:green"> complements </span>**
+- if $\displaystyle E_{q_2, p_1} > 0,$ the products are **<span style = "color:green"> substitutes </span>**
+- if $E_{q_2, p_1} < 0,$ the products are **<span style = "color:green"> complements </span>**
 
 :::{note} Problem 11.6
 :icon: false
@@ -83,7 +83,7 @@ There are two products $A$ and $B$ on the market, whose prices are $p_1, p_2$ re
 \begin{equation*}
 q(p_1, p_2) = \frac{1}{2}p_1^2 + \frac{5}{p_2}.
 \end{equation*}
-Find the coefficients of price and cross-price elastiticities at the point $(p_1,p_2) = (1, 2).$ Are these products substitutes or complements?
+Find the price and cross-price elastiticities at the point $(p_1,p_2) = (1, 2).$ Are these products substitutes or complements?
 :::
 
 :::{note} Problem 11.7
