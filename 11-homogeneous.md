@@ -90,7 +90,7 @@ Find the price and cross-price elastiticities at the point $(p_1,p_2) = (1, 2).$
 :icon: false
 In a global card payment market, two transaction processing companies $A$ and $B$ are selling their services. Company $A$ is charging the price $p_1$ per transaction and company $B$ is charging $p_2$ per transaction. The demand for the services of the company $B$ is modelled by the function
 \begin{equation*}
-q_2(p_1, p_2) = \frac{1}{4}p_1^4+5p_2.
+q_2(p_1, p_2) = \frac{1}{4}p_1^4-5p_2.
 \end{equation*}
 - Find the price and cross-price elasticity of that demand.
 - If company $B$ is charging $p_2 = 25$ units per transaction, for what prices can company $A$ charge the transactions so that the services these companies offer are substitutes?
