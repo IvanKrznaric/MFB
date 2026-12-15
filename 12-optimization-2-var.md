@@ -99,7 +99,7 @@ Per-unit-prices of products $A$ and $B$ are equal to $p_1 = 2$ and $p_2 =1$ resp
 :icon: false
 A tech startup is modelling how its stock price depends on its investments in R&D and its investments in marketing. Analysts model the stock price with the function
 \begin{equation*}
-f(x,y) = e^{-2x^2-16y+540},
+    f(x,y) = e^{-2x^2-16y+640},
 \end{equation*}
 where $x$ denotes the amount of money invested in R&D while $y$ denotes the amount of money invested in marketing. If the company plans to allocate $40$ monetary units between R&D and marketing, determine the optimal allocation of funds between them so that the company maximizes the value of its stock.
 :::
