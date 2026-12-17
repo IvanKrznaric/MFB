@@ -22,8 +22,8 @@ D_1 = f_{xx}, \quad D_2 =  \det H_f .
 \end{equation*}
 Now we distinguish between three possible cases:
 - if $D_2 < 0,$ then $(x,y)$ is a saddle point,
-- if $D_2 < 0$ and $D_1 > 0,$ then $(x,y)$ is a local minimum,
-- if $D_2 < 0$ and $D_1 < 0,$ then $(x,y)$ is a local maximum.
+- if $D_2 > 0$ and $D_1 > 0,$ then $(x,y)$ is a local minimum,
+- if $D_2 > 0$ and $D_1 < 0,$ then $(x,y)$ is a local maximum.
 
 :::{note} Problem 12.1
 :icon: false
